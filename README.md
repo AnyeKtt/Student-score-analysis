@@ -1,5 +1,7 @@
 # 学生成绩数据可视化分析系统
 
+> **Windows 免安装版下载**：[Releases › 1.0.0 界面版](https://github.com/AnyeKtt/Student-score-analysis/releases/tag/v1.0.0)（约 51 MB，双击即用）
+
 基于 Python 的学生成绩数据可视化分析工具，可作为毕业设计 / 课程实训项目。程序支持导入 Excel、CSV 成绩单，也支持手动录入或直接使用内置示例数据，自动完成数据清洗、统计指标计算，并绘制七类统计图表，同时支持导出统计报表。
 
 ![启动界面](docs/screenshots/welcome.png)
@@ -19,9 +21,9 @@
 
 ## 快速开始
 
-### 方式一：直接运行 exe
+### 方式一：直接下载 exe（推荐，无需 Python）
 
-双击 `成绩分析系统.exe`（或 `运行程序.bat`），无需安装 Python。
+到 [Releases 页面](https://github.com/AnyeKtt/Student-score-analysis/releases) 下载 `GradeAnalyzer-Windows-x64.exe`（约 51 MB，Windows 10/11 64 位，免安装），双击即用，下载后可自行重命名为 `成绩分析系统.exe`。
 
 ### 方式二：源码运行
 
